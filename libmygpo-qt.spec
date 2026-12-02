@@ -5,10 +5,10 @@
 Summary:	Qt Library that wraps the gpodder.net Web API
 Name:		libmygpo-qt
 Version:	1.2.0
-Release:	1
+Release:	2
 License:	LGPLv3+
 Group:		Development/KDE and Qt
-Url:		https://wiki.gpodder.org/wiki/Libmygpo-qt
+Url:		https://github.com/gpodder/libmygpo-qt/
 Source0:   https://github.com/gpodder/libmygpo-qt/archive/%{version}/%{name}-%{version}.tar.gz
 #Source0:	http://stefan.derkits.at/files/libmygpo-qt/libmygpo-qt.1.0.8.tar.gz
 BuildRequires: make
